@@ -1,0 +1,14 @@
+A simple kafka consumer spring boot application:
+Programs:
+* SpringBootKafkaApplication2Application.java
+* KafkaMessageConsumerService.java
+* KafkaMessageConsumerServiceImpl.java
+Notes:
+* We can produce message using console by below command:
+D:\Softwares\kafka> .\bin\windows\kafka-console-producer.bat --topic demo-topic --bootstrap-server localhost:9092
+Output:
+Hai from Sree Sagar -1
+Hai from Sree Sagar -2
+Hai from Sree Sagar -3
+Hai from Sree Sagar -4
+Hai from Sree Sagar -5
