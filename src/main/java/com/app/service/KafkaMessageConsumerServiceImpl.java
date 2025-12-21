@@ -6,7 +6,7 @@ import org.springframework.stereotype.Service;
 @Service
 public class KafkaMessageConsumerServiceImpl implements KafkaMessageConsumerService {
 	
-	@KafkaListener(topics = "demo-topic", groupId = "demo-group")
+	@KafkaListener(topics = "demo-topic", groupId = "group-1")
 	@Override
 	public void getMessage(String message) {
 		System.out.println(message);
